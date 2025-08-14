@@ -306,7 +306,7 @@
 #
 # @param docker_msft_provider_version
 #   The version of the Microsoft Docker Provider Module
-#
+# @param docker_package_key_name name of GPG key
 # @param docker_ce_start_command
 # @param docker_ce_package_name
 # @param docker_ce_cli_package_name
@@ -365,6 +365,7 @@ class docker (
   Optional[String]                        $docker_package_key_source         = $docker::params::package_key_source,
   Optional[Boolean]                       $docker_package_key_check_source   = $docker::params::package_key_check_source,
   Optional[String]                        $docker_package_key_id             = $docker::params::package_key_id,
+  Optional[String]                        $docker_package_key_name           = $docker::params::package_key_name,
   Optional[String]                        $docker_package_release            = $docker::params::package_release,
   String                                  $docker_engine_start_command       = $docker::params::docker_engine_start_command,
   String                                  $docker_engine_package_name        = $docker::params::docker_engine_package_name,

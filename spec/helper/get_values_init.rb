@@ -17,6 +17,7 @@ def get_values_init(_params, _facts)
         package_location   = _params['docker_ce_source_location']
         package_key_source = _params['docker_ce_key_source']
         package_key        = _params['docker_ce_key_id']
+        package_key_name   = _params['docker_ce_key_name']
         package_repos      = _params['docker_ce_channel']
         release            = _params['docker_ce_release']
       when 'RedHat'

@@ -24,6 +24,7 @@ shared_examples 'repos' do |params, facts|
   when 'Debian'
     release       = values['release']
     package_key   = values['package_key']
+    package_key_name = values['package_key_name']
     package_repos = values['package_repos']
 
     if params['use_upstream_package_source']
@@ -34,7 +35,7 @@ shared_examples 'repos' do |params, facts|
           'release' => release,
           'repos' => package_repos,
           'key' => {
-            'id' => package_key,
+            'name'   => package_key_name,
             'source' => key_source
           },
           'include' => {

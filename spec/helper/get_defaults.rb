@@ -141,7 +141,7 @@ def get_defaults(_facts)
     package_ee_repos              = docker_ee_repos
     package_ee_source_location    = docker_ee_source_location
     package_key_check_source      = :undef
-    package_key_id                = '58118E89F3A912897C070ADBF76221572C52609D'
+    package_key_name              = 'docker.gpg'
     package_key_source            = 'https://apt.dockerproject.org/gpg'
     package_source_location       = 'http://apt.dockerproject.org/repo'
 

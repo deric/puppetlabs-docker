@@ -173,6 +173,7 @@ class docker::params {
       $package_key_source            = 'https://apt.dockerproject.org/gpg'
       $package_key_check_source      = undef
       $package_key_id                = '58118E89F3A912897C070ADBF76221572C52609D'
+      $package_key_name              = 'docker.gpg'
       $package_ee_source_location    = $docker_ee_source_location
       $package_ee_key_source         = $docker_ee_key_source
       $package_ee_key_id             = $docker_ee_key_id
